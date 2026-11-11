@@ -1,7 +1,7 @@
 [plotly_artifacts]
-git-tree-sha1 = "5c09583793b0ad2f87803bc683fc17b54e50d7ba"
+git-tree-sha1 = "16b79d5c45487458d4076c07fc226775da68ceef"
 
     [[plotly_artifacts.download]]
-    sha256 = "b3f405f988ebb87b37ccd908c4dfe988ee7286e47c5e0cdfa6df98eb7cbf35a9"
-    size = 1968712
-    url = "https://github.com/empet/PlotlyLight.jl/releases/download/artifacts/plotly_artifacts-5c09583793b0ad2f87803bc683fc17b54e50d7ba.tar.gz"
+    sha256 = "a50320b5487af7173622e584952dc36b319052d0661960e1ff19cc8c1d73cb60"
+    size = 1970509
+    url = "https://github.com/empet/PlotlyLight.jl/releases/download/artifacts/plotly_artifacts-16b79d5c45487458d4076c07fc226775da68ceef.tar.gz"
